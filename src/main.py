@@ -16,6 +16,9 @@ def main():
     tree_split = split_by_recent_gw_percent(df_tree)
     tree_results = run_tree_comparison(tree_split)
 
+    tree_results.to_csv('Fantasy-Premier-League-data/tree_data.csv', index=False)
+    linear_results.to_csv('Fantasy-Premier-League-data/tree_data.csv', index=False)
+    
     print(tree_results)
     print(linear_results)
     return
